@@ -1,0 +1,33 @@
+  x assignment property is invalid syntax
+   ,-[$DIR/tests/errors/issue-12486/in-pattern/input.js:1:1]
+ 1 | [{a=1}.x] = 0;
+   :   ^^^
+ 2 | ({b: {a=1}.x} = 0);
+   `----
+  x assignment property is invalid syntax
+   ,-[$DIR/tests/errors/issue-12486/in-pattern/input.js:2:1]
+ 1 | [{a=1}.x] = 0;
+ 2 | ({b: {a=1}.x} = 0);
+   :       ^^^
+ 3 | [{a=1}, {b=2}.x] = 0;
+   `----
+  x assignment property is invalid syntax
+   ,-[$DIR/tests/errors/issue-12486/in-pattern/input.js:3:1]
+ 2 | ({b: {a=1}.x} = 0);
+ 3 | [{a=1}, {b=2}.x] = 0;
+   :          ^^^
+ 4 | (a = [{b=1}].x = 1) => 1;
+   `----
+  x assignment property is invalid syntax
+   ,-[$DIR/tests/errors/issue-12486/in-pattern/input.js:4:1]
+ 3 | [{a=1}, {b=2}.x] = 0;
+ 4 | (a = [{b=1}].x = 1) => 1;
+   :        ^^^
+ 5 | [{a=1}.x = 1] = 0;
+   `----
+  x assignment property is invalid syntax
+   ,-[$DIR/tests/errors/issue-12486/in-pattern/input.js:5:1]
+ 4 | (a = [{b=1}].x = 1) => 1;
+ 5 | [{a=1}.x = 1] = 0;
+   :   ^^^
+   `----

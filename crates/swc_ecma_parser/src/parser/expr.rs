@@ -1285,6 +1285,113 @@ impl<I: Tokens> Parser<I> {
             .map(|parsed| parsed.expression)
     }
 
+    /// Reports shorthand property initializers inside an object or array
+    /// literal that is followed by a subscript.
+    ///
+    /// Such a literal can never be reinterpreted as an assignment pattern, so
+    /// cover grammar `{ a = 1 }` properties are invalid here.
+    fn check_invalid_assign_props_in_literal(&mut self, expr: &Expr) {
+        match expr {
+            Expr::Object(obj) => {
+                for prop in &obj.props {
+                    match prop {
+                        PropOrSpread::Spread(SpreadElement { expr, .. }) => {
+                            self.check_invalid_assign_props_in_literal(expr);
+                        }
+                        PropOrSpread::Prop(prop) => match &**prop {
+                            Prop::Assign(assign) => {
+                                self.emit_err(assign.span, SyntaxError::AssignProperty);
+                            }
+                            Prop::KeyValue(kv) => {
+                                self.check_invalid_assign_props_in_literal(&kv.value);
+                            }
+                            _ => {}
+                        },
+                    }
+                }
+            }
+            Expr::Array(arr) => {
+                for elem in arr.elems.iter().flatten() {
+                    self.check_invalid_assign_props_in_literal(&elem.expr);
+                }
+            }
+            Expr::Paren(paren) => {
+                self.check_invalid_assign_props_in_literal(&paren.expr);
+            }
+            Expr::Member(member) => {
+                self.check_invalid_assign_props_in_literal(&member.obj);
+                if let MemberProp::Computed(computed) = &member.prop {
+                    self.check_invalid_assign_props_in_literal(&computed.expr);
+                }
+            }
+            Expr::Call(call) => {
+                if let Callee::Expr(callee) = &call.callee {
+                    self.check_invalid_assign_props_in_literal(callee);
+                }
+                for arg in &call.args {
+                    self.check_invalid_assign_props_in_literal(&arg.expr);
+                }
+            }
+            Expr::New(new_expr) => {
+                self.check_invalid_assign_props_in_literal(&new_expr.callee);
+                if let Some(args) = &new_expr.args {
+                    for arg in args {
+                        self.check_invalid_assign_props_in_literal(&arg.expr);
+                    }
+                }
+            }
+            Expr::Assign(assign) => {
+                self.check_invalid_assign_props_in_literal(&assign.right);
+            }
+            Expr::Bin(bin) => {
+                self.check_invalid_assign_props_in_literal(&bin.left);
+                self.check_invalid_assign_props_in_literal(&bin.right);
+            }
+            Expr::Unary(unary) => {
+                self.check_invalid_assign_props_in_literal(&unary.arg);
+            }
+            Expr::Update(update) => {
+                self.check_invalid_assign_props_in_literal(&update.arg);
+            }
+            Expr::Cond(cond) => {
+                self.check_invalid_assign_props_in_literal(&cond.test);
+                self.check_invalid_assign_props_in_literal(&cond.cons);
+                self.check_invalid_assign_props_in_literal(&cond.alt);
+            }
+            Expr::Seq(seq) => {
+                for expr in &seq.exprs {
+                    self.check_invalid_assign_props_in_literal(expr);
+                }
+            }
+            Expr::Await(await_expr) => {
+                self.check_invalid_assign_props_in_literal(&await_expr.arg);
+            }
+            Expr::Yield(yield_expr) => {
+                if let Some(arg) = &yield_expr.arg {
+                    self.check_invalid_assign_props_in_literal(arg);
+                }
+            }
+            Expr::Tpl(tpl) => {
+                for expr in &tpl.exprs {
+                    self.check_invalid_assign_props_in_literal(expr);
+                }
+            }
+            Expr::TaggedTpl(tagged) => {
+                self.check_invalid_assign_props_in_literal(&tagged.tag);
+                for expr in &tagged.tpl.exprs {
+                    self.check_invalid_assign_props_in_literal(expr);
+                }
+            }
+            Expr::TsAs(expr) => self.check_invalid_assign_props_in_literal(&expr.expr),
+            Expr::TsSatisfies(expr) => self.check_invalid_assign_props_in_literal(&expr.expr),
+            Expr::TsTypeAssertion(expr) => self.check_invalid_assign_props_in_literal(&expr.expr),
+            Expr::TsConstAssertion(expr) => self.check_invalid_assign_props_in_literal(&expr.expr),
+            Expr::TsNonNull(expr) => self.check_invalid_assign_props_in_literal(&expr.expr),
+            Expr::TsInstantiation(expr) => self.check_invalid_assign_props_in_literal(&expr.expr),
+            _ => {}
+        }
+    }
+
     fn parse_postfix_chain<const NO_COMPUTED: bool>(
         &mut self,
         mut expr: Box<Expr>,
@@ -1306,6 +1413,10 @@ impl<I: Tokens> Parser<I> {
                 | Token::LShift
         ) {
             return Ok(expr.into());
+        }
+
+        if matches!(&*expr, Expr::Object(..) | Expr::Array(..)) {
+            self.check_invalid_assign_props_in_literal(&expr);
         }
 
         let syntax = self.input().syntax();

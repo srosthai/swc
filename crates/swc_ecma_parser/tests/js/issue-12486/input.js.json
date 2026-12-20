@@ -1,0 +1,1051 @@
+{
+  "type": "Script",
+  "span": {
+    "start": 1,
+    "end": 229
+  },
+  "body": [
+    {
+      "type": "ExpressionStatement",
+      "span": {
+        "start": 1,
+        "end": 13
+      },
+      "expression": {
+        "type": "ParenthesisExpression",
+        "span": {
+          "start": 1,
+          "end": 12
+        },
+        "expression": {
+          "type": "AssignmentExpression",
+          "span": {
+            "start": 2,
+            "end": 11
+          },
+          "operator": "=",
+          "left": {
+            "type": "ObjectPattern",
+            "span": {
+              "start": 2,
+              "end": 7
+            },
+            "properties": [
+              {
+                "type": "AssignmentPatternProperty",
+                "span": {
+                  "start": 3,
+                  "end": 6
+                },
+                "key": {
+                  "type": "Identifier",
+                  "span": {
+                    "start": 3,
+                    "end": 4
+                  },
+                  "ctxt": 0,
+                  "value": "a",
+                  "optional": false,
+                  "typeAnnotation": null
+                },
+                "value": {
+                  "type": "NumericLiteral",
+                  "span": {
+                    "start": 5,
+                    "end": 6
+                  },
+                  "value": 1.0,
+                  "raw": "1"
+                }
+              }
+            ],
+            "optional": false,
+            "typeAnnotation": null
+          },
+          "right": {
+            "type": "NumericLiteral",
+            "span": {
+              "start": 10,
+              "end": 11
+            },
+            "value": 0.0,
+            "raw": "0"
+          }
+        }
+      }
+    },
+    {
+      "type": "ExpressionStatement",
+      "span": {
+        "start": 14,
+        "end": 26
+      },
+      "expression": {
+        "type": "AssignmentExpression",
+        "span": {
+          "start": 14,
+          "end": 25
+        },
+        "operator": "=",
+        "left": {
+          "type": "ArrayPattern",
+          "span": {
+            "start": 14,
+            "end": 21
+          },
+          "elements": [
+            {
+              "type": "ObjectPattern",
+              "span": {
+                "start": 15,
+                "end": 20
+              },
+              "properties": [
+                {
+                  "type": "AssignmentPatternProperty",
+                  "span": {
+                    "start": 16,
+                    "end": 19
+                  },
+                  "key": {
+                    "type": "Identifier",
+                    "span": {
+                      "start": 16,
+                      "end": 17
+                    },
+                    "ctxt": 0,
+                    "value": "a",
+                    "optional": false,
+                    "typeAnnotation": null
+                  },
+                  "value": {
+                    "type": "NumericLiteral",
+                    "span": {
+                      "start": 18,
+                      "end": 19
+                    },
+                    "value": 1.0,
+                    "raw": "1"
+                  }
+                }
+              ],
+              "optional": false,
+              "typeAnnotation": null
+            }
+          ],
+          "optional": false,
+          "typeAnnotation": null
+        },
+        "right": {
+          "type": "NumericLiteral",
+          "span": {
+            "start": 24,
+            "end": 25
+          },
+          "value": 0.0,
+          "raw": "0"
+        }
+      }
+    },
+    {
+      "type": "ExpressionStatement",
+      "span": {
+        "start": 27,
+        "end": 44
+      },
+      "expression": {
+        "type": "ParenthesisExpression",
+        "span": {
+          "start": 27,
+          "end": 43
+        },
+        "expression": {
+          "type": "AssignmentExpression",
+          "span": {
+            "start": 28,
+            "end": 42
+          },
+          "operator": "=",
+          "left": {
+            "type": "ObjectPattern",
+            "span": {
+              "start": 28,
+              "end": 38
+            },
+            "properties": [
+              {
+                "type": "KeyValuePatternProperty",
+                "key": {
+                  "type": "Identifier",
+                  "span": {
+                    "start": 29,
+                    "end": 30
+                  },
+                  "value": "b"
+                },
+                "value": {
+                  "type": "ObjectPattern",
+                  "span": {
+                    "start": 32,
+                    "end": 37
+                  },
+                  "properties": [
+                    {
+                      "type": "AssignmentPatternProperty",
+                      "span": {
+                        "start": 33,
+                        "end": 36
+                      },
+                      "key": {
+                        "type": "Identifier",
+                        "span": {
+                          "start": 33,
+                          "end": 34
+                        },
+                        "ctxt": 0,
+                        "value": "a",
+                        "optional": false,
+                        "typeAnnotation": null
+                      },
+                      "value": {
+                        "type": "NumericLiteral",
+                        "span": {
+                          "start": 35,
+                          "end": 36
+                        },
+                        "value": 1.0,
+                        "raw": "1"
+                      }
+                    }
+                  ],
+                  "optional": false,
+                  "typeAnnotation": null
+                }
+              }
+            ],
+            "optional": false,
+            "typeAnnotation": null
+          },
+          "right": {
+            "type": "NumericLiteral",
+            "span": {
+              "start": 41,
+              "end": 42
+            },
+            "value": 0.0,
+            "raw": "0"
+          }
+        }
+      }
+    },
+    {
+      "type": "ExpressionStatement",
+      "span": {
+        "start": 45,
+        "end": 64
+      },
+      "expression": {
+        "type": "ParenthesisExpression",
+        "span": {
+          "start": 45,
+          "end": 63
+        },
+        "expression": {
+          "type": "AssignmentExpression",
+          "span": {
+            "start": 46,
+            "end": 62
+          },
+          "operator": "=",
+          "left": {
+            "type": "ObjectPattern",
+            "span": {
+              "start": 46,
+              "end": 58
+            },
+            "properties": [
+              {
+                "type": "KeyValuePatternProperty",
+                "key": {
+                  "type": "Identifier",
+                  "span": {
+                    "start": 47,
+                    "end": 48
+                  },
+                  "value": "a"
+                },
+                "value": {
+                  "type": "ArrayPattern",
+                  "span": {
+                    "start": 50,
+                    "end": 57
+                  },
+                  "elements": [
+                    {
+                      "type": "ObjectPattern",
+                      "span": {
+                        "start": 51,
+                        "end": 56
+                      },
+                      "properties": [
+                        {
+                          "type": "AssignmentPatternProperty",
+                          "span": {
+                            "start": 52,
+                            "end": 55
+                          },
+                          "key": {
+                            "type": "Identifier",
+                            "span": {
+                              "start": 52,
+                              "end": 53
+                            },
+                            "ctxt": 0,
+                            "value": "b",
+                            "optional": false,
+                            "typeAnnotation": null
+                          },
+                          "value": {
+                            "type": "NumericLiteral",
+                            "span": {
+                              "start": 54,
+                              "end": 55
+                            },
+                            "value": 1.0,
+                            "raw": "1"
+                          }
+                        }
+                      ],
+                      "optional": false,
+                      "typeAnnotation": null
+                    }
+                  ],
+                  "optional": false,
+                  "typeAnnotation": null
+                }
+              }
+            ],
+            "optional": false,
+            "typeAnnotation": null
+          },
+          "right": {
+            "type": "Identifier",
+            "span": {
+              "start": 61,
+              "end": 62
+            },
+            "ctxt": 0,
+            "value": "c",
+            "optional": false
+          }
+        }
+      }
+    },
+    {
+      "type": "ExpressionStatement",
+      "span": {
+        "start": 65,
+        "end": 86
+      },
+      "expression": {
+        "type": "AssignmentExpression",
+        "span": {
+          "start": 65,
+          "end": 85
+        },
+        "operator": "=",
+        "left": {
+          "type": "ArrayPattern",
+          "span": {
+            "start": 65,
+            "end": 81
+          },
+          "elements": [
+            {
+              "type": "ObjectPattern",
+              "span": {
+                "start": 66,
+                "end": 71
+              },
+              "properties": [
+                {
+                  "type": "AssignmentPatternProperty",
+                  "span": {
+                    "start": 67,
+                    "end": 70
+                  },
+                  "key": {
+                    "type": "Identifier",
+                    "span": {
+                      "start": 67,
+                      "end": 68
+                    },
+                    "ctxt": 0,
+                    "value": "a",
+                    "optional": false,
+                    "typeAnnotation": null
+                  },
+                  "value": {
+                    "type": "NumericLiteral",
+                    "span": {
+                      "start": 69,
+                      "end": 70
+                    },
+                    "value": 1.0,
+                    "raw": "1"
+                  }
+                }
+              ],
+              "optional": false,
+              "typeAnnotation": null
+            },
+            {
+              "type": "ArrayPattern",
+              "span": {
+                "start": 73,
+                "end": 80
+              },
+              "elements": [
+                {
+                  "type": "ObjectPattern",
+                  "span": {
+                    "start": 74,
+                    "end": 79
+                  },
+                  "properties": [
+                    {
+                      "type": "AssignmentPatternProperty",
+                      "span": {
+                        "start": 75,
+                        "end": 78
+                      },
+                      "key": {
+                        "type": "Identifier",
+                        "span": {
+                          "start": 75,
+                          "end": 76
+                        },
+                        "ctxt": 0,
+                        "value": "b",
+                        "optional": false,
+                        "typeAnnotation": null
+                      },
+                      "value": {
+                        "type": "NumericLiteral",
+                        "span": {
+                          "start": 77,
+                          "end": 78
+                        },
+                        "value": 2.0,
+                        "raw": "2"
+                      }
+                    }
+                  ],
+                  "optional": false,
+                  "typeAnnotation": null
+                }
+              ],
+              "optional": false,
+              "typeAnnotation": null
+            }
+          ],
+          "optional": false,
+          "typeAnnotation": null
+        },
+        "right": {
+          "type": "NumericLiteral",
+          "span": {
+            "start": 84,
+            "end": 85
+          },
+          "value": 0.0,
+          "raw": "0"
+        }
+      }
+    },
+    {
+      "type": "ExpressionStatement",
+      "span": {
+        "start": 87,
+        "end": 104
+      },
+      "expression": {
+        "type": "AssignmentExpression",
+        "span": {
+          "start": 87,
+          "end": 103
+        },
+        "operator": "=",
+        "left": {
+          "type": "ArrayPattern",
+          "span": {
+            "start": 87,
+            "end": 99
+          },
+          "elements": [
+            {
+              "type": "AssignmentPattern",
+              "span": {
+                "start": 88,
+                "end": 98
+              },
+              "left": {
+                "type": "ObjectPattern",
+                "span": {
+                  "start": 88,
+                  "end": 93
+                },
+                "properties": [
+                  {
+                    "type": "AssignmentPatternProperty",
+                    "span": {
+                      "start": 89,
+                      "end": 92
+                    },
+                    "key": {
+                      "type": "Identifier",
+                      "span": {
+                        "start": 89,
+                        "end": 90
+                      },
+                      "ctxt": 0,
+                      "value": "a",
+                      "optional": false,
+                      "typeAnnotation": null
+                    },
+                    "value": {
+                      "type": "NumericLiteral",
+                      "span": {
+                        "start": 91,
+                        "end": 92
+                      },
+                      "value": 1.0,
+                      "raw": "1"
+                    }
+                  }
+                ],
+                "optional": false,
+                "typeAnnotation": null
+              },
+              "right": {
+                "type": "ObjectExpression",
+                "span": {
+                  "start": 96,
+                  "end": 98
+                },
+                "properties": []
+              }
+            }
+          ],
+          "optional": false,
+          "typeAnnotation": null
+        },
+        "right": {
+          "type": "NumericLiteral",
+          "span": {
+            "start": 102,
+            "end": 103
+          },
+          "value": 0.0,
+          "raw": "0"
+        }
+      }
+    },
+    {
+      "type": "ForOfStatement",
+      "span": {
+        "start": 105,
+        "end": 122
+      },
+      "await": false,
+      "left": {
+        "type": "ObjectPattern",
+        "span": {
+          "start": 110,
+          "end": 115
+        },
+        "properties": [
+          {
+            "type": "AssignmentPatternProperty",
+            "span": {
+              "start": 111,
+              "end": 114
+            },
+            "key": {
+              "type": "Identifier",
+              "span": {
+                "start": 111,
+                "end": 112
+              },
+              "ctxt": 0,
+              "value": "a",
+              "optional": false,
+              "typeAnnotation": null
+            },
+            "value": {
+              "type": "NumericLiteral",
+              "span": {
+                "start": 113,
+                "end": 114
+              },
+              "value": 1.0,
+              "raw": "1"
+            }
+          }
+        ],
+        "optional": false,
+        "typeAnnotation": null
+      },
+      "right": {
+        "type": "Identifier",
+        "span": {
+          "start": 119,
+          "end": 120
+        },
+        "ctxt": 0,
+        "value": "y",
+        "optional": false
+      },
+      "body": {
+        "type": "EmptyStatement",
+        "span": {
+          "start": 121,
+          "end": 122
+        }
+      }
+    },
+    {
+      "type": "ExpressionStatement",
+      "span": {
+        "start": 123,
+        "end": 136
+      },
+      "expression": {
+        "type": "ArrowFunctionExpression",
+        "span": {
+          "start": 123,
+          "end": 135
+        },
+        "ctxt": 0,
+        "params": [
+          {
+            "type": "ObjectPattern",
+            "span": {
+              "start": 124,
+              "end": 129
+            },
+            "properties": [
+              {
+                "type": "AssignmentPatternProperty",
+                "span": {
+                  "start": 125,
+                  "end": 128
+                },
+                "key": {
+                  "type": "Identifier",
+                  "span": {
+                    "start": 125,
+                    "end": 126
+                  },
+                  "ctxt": 0,
+                  "value": "a",
+                  "optional": false,
+                  "typeAnnotation": null
+                },
+                "value": {
+                  "type": "NumericLiteral",
+                  "span": {
+                    "start": 127,
+                    "end": 128
+                  },
+                  "value": 1.0,
+                  "raw": "1"
+                }
+              }
+            ],
+            "optional": false,
+            "typeAnnotation": null
+          }
+        ],
+        "body": {
+          "type": "NumericLiteral",
+          "span": {
+            "start": 134,
+            "end": 135
+          },
+          "value": 0.0,
+          "raw": "0"
+        },
+        "async": false,
+        "generator": false,
+        "typeParameters": null,
+        "returnType": null
+      }
+    },
+    {
+      "type": "ExpressionStatement",
+      "span": {
+        "start": 137,
+        "end": 156
+      },
+      "expression": {
+        "type": "ArrowFunctionExpression",
+        "span": {
+          "start": 137,
+          "end": 155
+        },
+        "ctxt": 0,
+        "params": [
+          {
+            "type": "ObjectPattern",
+            "span": {
+              "start": 144,
+              "end": 149
+            },
+            "properties": [
+              {
+                "type": "AssignmentPatternProperty",
+                "span": {
+                  "start": 145,
+                  "end": 148
+                },
+                "key": {
+                  "type": "Identifier",
+                  "span": {
+                    "start": 145,
+                    "end": 146
+                  },
+                  "ctxt": 0,
+                  "value": "a",
+                  "optional": false,
+                  "typeAnnotation": null
+                },
+                "value": {
+                  "type": "NumericLiteral",
+                  "span": {
+                    "start": 147,
+                    "end": 148
+                  },
+                  "value": 1.0,
+                  "raw": "1"
+                }
+              }
+            ],
+            "optional": false,
+            "typeAnnotation": null
+          }
+        ],
+        "body": {
+          "type": "NumericLiteral",
+          "span": {
+            "start": 154,
+            "end": 155
+          },
+          "value": 0.0,
+          "raw": "0"
+        },
+        "async": true,
+        "generator": false,
+        "typeParameters": null,
+        "returnType": null
+      }
+    },
+    {
+      "type": "ExpressionStatement",
+      "span": {
+        "start": 157,
+        "end": 174
+      },
+      "expression": {
+        "type": "AssignmentExpression",
+        "span": {
+          "start": 157,
+          "end": 173
+        },
+        "operator": "=",
+        "left": {
+          "type": "MemberExpression",
+          "span": {
+            "start": 157,
+            "end": 169
+          },
+          "object": {
+            "type": "ArrayExpression",
+            "span": {
+              "start": 157,
+              "end": 167
+            },
+            "elements": [
+              {
+                "spread": null,
+                "expression": {
+                  "type": "ObjectExpression",
+                  "span": {
+                    "start": 158,
+                    "end": 166
+                  },
+                  "properties": [
+                    {
+                      "type": "KeyValueProperty",
+                      "key": {
+                        "type": "Identifier",
+                        "span": {
+                          "start": 160,
+                          "end": 161
+                        },
+                        "value": "a"
+                      },
+                      "value": {
+                        "type": "NumericLiteral",
+                        "span": {
+                          "start": 163,
+                          "end": 164
+                        },
+                        "value": 1.0,
+                        "raw": "1"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "property": {
+            "type": "Identifier",
+            "span": {
+              "start": 168,
+              "end": 169
+            },
+            "value": "a"
+          }
+        },
+        "right": {
+          "type": "NumericLiteral",
+          "span": {
+            "start": 172,
+            "end": 173
+          },
+          "value": 1.0,
+          "raw": "1"
+        }
+      }
+    },
+    {
+      "type": "ExpressionStatement",
+      "span": {
+        "start": 175,
+        "end": 192
+      },
+      "expression": {
+        "type": "ParenthesisExpression",
+        "span": {
+          "start": 175,
+          "end": 191
+        },
+        "expression": {
+          "type": "AssignmentExpression",
+          "span": {
+            "start": 176,
+            "end": 190
+          },
+          "operator": "=",
+          "left": {
+            "type": "MemberExpression",
+            "span": {
+              "start": 176,
+              "end": 186
+            },
+            "object": {
+              "type": "ObjectExpression",
+              "span": {
+                "start": 176,
+                "end": 184
+              },
+              "properties": [
+                {
+                  "type": "KeyValueProperty",
+                  "key": {
+                    "type": "Identifier",
+                    "span": {
+                      "start": 178,
+                      "end": 179
+                    },
+                    "value": "a"
+                  },
+                  "value": {
+                    "type": "NumericLiteral",
+                    "span": {
+                      "start": 181,
+                      "end": 182
+                    },
+                    "value": 1.0,
+                    "raw": "1"
+                  }
+                }
+              ]
+            },
+            "property": {
+              "type": "Identifier",
+              "span": {
+                "start": 185,
+                "end": 186
+              },
+              "value": "a"
+            }
+          },
+          "right": {
+            "type": "NumericLiteral",
+            "span": {
+              "start": 189,
+              "end": 190
+            },
+            "value": 1.0,
+            "raw": "1"
+          }
+        }
+      }
+    },
+    {
+      "type": "ExpressionStatement",
+      "span": {
+        "start": 193,
+        "end": 207
+      },
+      "expression": {
+        "type": "AssignmentExpression",
+        "span": {
+          "start": 193,
+          "end": 206
+        },
+        "operator": "=",
+        "left": {
+          "type": "MemberExpression",
+          "span": {
+            "start": 193,
+            "end": 202
+          },
+          "object": {
+            "type": "ArrayExpression",
+            "span": {
+              "start": 193,
+              "end": 200
+            },
+            "elements": [
+              {
+                "spread": null,
+                "expression": {
+                  "type": "ObjectExpression",
+                  "span": {
+                    "start": 194,
+                    "end": 199
+                  },
+                  "properties": [
+                    {
+                      "type": "Identifier",
+                      "span": {
+                        "start": 196,
+                        "end": 197
+                      },
+                      "ctxt": 0,
+                      "value": "a",
+                      "optional": false
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "property": {
+            "type": "Identifier",
+            "span": {
+              "start": 201,
+              "end": 202
+            },
+            "value": "a"
+          }
+        },
+        "right": {
+          "type": "NumericLiteral",
+          "span": {
+            "start": 205,
+            "end": 206
+          },
+          "value": 1.0,
+          "raw": "1"
+        }
+      }
+    },
+    {
+      "type": "ForOfStatement",
+      "span": {
+        "start": 208,
+        "end": 229
+      },
+      "await": false,
+      "left": {
+        "type": "MemberExpression",
+        "span": {
+          "start": 213,
+          "end": 222
+        },
+        "object": {
+          "type": "ArrayExpression",
+          "span": {
+            "start": 213,
+            "end": 220
+          },
+          "elements": [
+            {
+              "spread": null,
+              "expression": {
+                "type": "ObjectExpression",
+                "span": {
+                  "start": 214,
+                  "end": 219
+                },
+                "properties": [
+                  {
+                    "type": "Identifier",
+                    "span": {
+                      "start": 216,
+                      "end": 217
+                    },
+                    "ctxt": 0,
+                    "value": "a",
+                    "optional": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "property": {
+          "type": "Identifier",
+          "span": {
+            "start": 221,
+            "end": 222
+          },
+          "value": "x"
+        }
+      },
+      "right": {
+        "type": "Identifier",
+        "span": {
+          "start": 226,
+          "end": 227
+        },
+        "ctxt": 0,
+        "value": "y",
+        "optional": false
+      },
+      "body": {
+        "type": "EmptyStatement",
+        "span": {
+          "start": 228,
+          "end": 229
+        }
+      }
+    }
+  ],
+  "interpreter": null
+}

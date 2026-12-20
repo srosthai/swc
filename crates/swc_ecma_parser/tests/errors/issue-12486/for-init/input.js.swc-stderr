@@ -1,0 +1,19 @@
+  x assignment property is invalid syntax
+   ,-[$DIR/tests/errors/issue-12486/for-init/input.js:1:1]
+ 1 | for ([{a=1}].x of y);
+   :        ^^^
+ 2 | for ({a=1}.x in y);
+   `----
+  x assignment property is invalid syntax
+   ,-[$DIR/tests/errors/issue-12486/for-init/input.js:2:1]
+ 1 | for ([{a=1}].x of y);
+ 2 | for ({a=1}.x in y);
+   :       ^^^
+ 3 | for ({a=1}.x = 1;;);
+   `----
+  x assignment property is invalid syntax
+   ,-[$DIR/tests/errors/issue-12486/for-init/input.js:3:1]
+ 2 | for ({a=1}.x in y);
+ 3 | for ({a=1}.x = 1;;);
+   :       ^^^
+   `----
